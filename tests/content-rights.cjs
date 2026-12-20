@@ -1,0 +1,6 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),create=require('./harness.cjs'),a=create(),{run,el}=a;
+assert.equal(run('HymnLibrary.rights.status'),'reference-only');a.change('practiceType','hymn');assert.match(el('hymnPublishedSource').innerHTML,/reference labels only/);assert.match(el('hymnPublishedSource').innerHTML,/not been determined/);
+for(const r of run('HymnLibrary.references')){for(const field of ['lyrics','melody','score','recording','audio'])assert.equal(r[field],undefined);a.ctx.ref=r.id;a.ctx.family=r.family;assert(run('JSON.stringify(HymnLibrary.plan({key:"C",reference:ref,family}))===JSON.stringify(HymnLibrary.plan({key:"C",reference:"general",family}))'),'reference selects generic family');}
+for(const entries of Object.values(run('HymnLibrary.published')))for(const e of entries)for(const field of ['lyrics','melody','audio','scoreImage'])assert.equal(e[field],undefined);
+const assets=fs.readdirSync('dist');assert(!assets.some(p=>/\.(?:mp3|wav|ogg|m4a|pdf|png|jpe?g)$/i.test(p)),'no bundled scores or recorded hymn tracks');
+console.log('Reference-only hymn notice, generic family equivalence and absence of bundled hymn lyrics/melodies/recordings passed.');

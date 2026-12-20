@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const ctx=vm.createContext({});for(const file of ['vocal-lessons','vocal-songs'])vm.runInContext(fs.readFileSync('dist/'+file+'.js','utf8'),ctx);const V=vm.runInContext('VocalSongs',ctx);
+assert.equal(V.catalog.length,4);assert.equal(V.complexities.length,3);assert.equal(new Set(V.catalog.map(s=>s.style)).size,4);
+let checked=0;
+for(const song of V.catalog){assert.equal(song.sourceType,'original');assert.equal(song.phrases.length,4);assert(song.lyrics.includes('\n'));assert.equal(song.span,7);for(const phrase of song.phrases){assert.equal(phrase.notes.reduce((s,n)=>s+n.beats,0),8);assert(phrase.notes.every(n=>typeof n.lyric==='string'&&n.lyric.length&&Number.isFinite(n.offset)&&n.beats>0));}
+for(const complexity of [1,2,3])for(let key=0;key<12;key++)for(const solfege of ['movable','fixed'])for(const phrase of ['all','0','1','2','3'])for(const [low,high] of [[36,60],[48,72],[60,84]]){const plan=V.sequence(song.id,{root:60+key,low,high,solfege,phrase,complexity});assert(plan.notes.length);assert.equal(plan.complexity,complexity);assert(plan.complexityHint);assert.equal(((plan.root-60-key)%12+12)%12,0);assert.equal(plan.beats,phrase==='all'?32:8);for(const note of plan.notes){assert(note.midi>=low&&note.midi<=high);assert(note.name&&note.syllable&&note.lyric);}assert.equal(plan.notes.filter(n=>n.phraseEnd).length,phrase==='all'?4:1);checked++;}
+const versions=[1,2,3].map(complexity=>V.sequence(song.id,{root:60,low:48,high:72,complexity}));
+assert(versions[1].notes.length>versions[0].notes.length);assert(versions[2].notes.length>versions[1].notes.length);const words=plan=>plan.notes.filter(n=>!n.melisma).map(n=>n.lyric).join(' ');assert.equal(words(versions[0]),words(versions[1]));assert.equal(words(versions[0]),words(versions[2]));
+for(const plan of versions){assert.equal(plan.beats,32);assert.equal(Math.min(...plan.notes.map(n=>n.midi)),plan.root);assert.equal(Math.max(...plan.notes.map(n=>n.midi)),plan.root+7);for(let phrase=0;phrase<4;phrase++)assert.equal(plan.notes.filter(n=>n.phraseIndex===phrase).reduce((n,x)=>n+x.beats,0),8);}
+assert.equal(V.sequence(song.id,{root:60,low:60,high:64}).notes.length,0);assert.match(V.sequence(song.id,{root:60,low:60,high:64}).warning,/does not fit/);assert.equal(V.sequence(song.id,{root:60,low:24,high:96,phrase:9}).notes.length,0);
+}
+assert.equal(V.sequence('missing').notes.length,0);assert.equal(V.sequence(V.catalog[0].id,{low:80,high:40}).notes.length,0);
+const blues=V.sequence('easyRoad',{root:60,low:48,high:72});assert(blues.notes.some(n=>n.syllable==='se'));assert(blues.notes.some(n=>n.syllable==='me'));assert.equal(blues.notes.at(-1).midi,blues.root);
+const jazz=V.sequence('takeYourTime',{root:64,rootName:'E',low:48,high:84});assert(jazz.notes.some(n=>n.name==='G♯4'));assert(jazz.notes.some(n=>n.beats===.5));assert.equal(jazz.notes.at(-1).midi,jazz.root);
+console.log(`Vocal songs: four original eight-bar songs, ${checked} transposed full-song/phrase plans, lyrics, rhythm, solfège and comfortable-range limits passed.`);
