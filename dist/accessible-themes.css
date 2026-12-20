@@ -1,0 +1,14 @@
+/* All new themes use light text on dark surfaces; no red/green distinction is required. */
+html[data-palette=navy]{--tr-base:#131e2b;--tr-panel:#1d2c3e;--tr-raised:#293d53;--tr-fg:#f2eee4;--tr-border:#90a6be;--tr-accent:#eed39b}
+html[data-palette=forest]{--tr-base:#14251f;--tr-panel:#20382e;--tr-raised:#2b493b;--tr-fg:#f2efe4;--tr-border:#95b3a0;--tr-accent:#e7d7a5}
+html[data-palette=charcoal]{--tr-base:#1b2027;--tr-panel:#282f39;--tr-raised:#343e4b;--tr-fg:#f0f2f5;--tr-border:#9aaabd;--tr-accent:#a9d7f4}
+html:is([data-palette=navy],[data-palette=forest],[data-palette=charcoal]){--paper:var(--tr-base);--panel:var(--tr-panel);--ink:var(--tr-fg);--muted:var(--tr-fg);--line:var(--tr-border);--plum:var(--tr-accent);--plum-dark:var(--tr-base);--plum-soft:var(--tr-raised);--gold:var(--tr-accent);--gold-light:var(--tr-accent);--green:var(--tr-accent)}
+html[data-palette] .appearance-control select{max-width:210px}
+html:is([data-palette=navy],[data-palette=forest],[data-palette=charcoal]) :is(.studio-sidebar,.studio-dock){background:var(--tr-base);color:var(--tr-fg);border-color:var(--tr-border)}
+html:is([data-palette=navy],[data-palette=forest],[data-palette=charcoal]) :is(.studio-hero,.learning-panel,.play-board,.focus-overlay,.hub-plan li){background:var(--tr-panel);color:var(--tr-fg);border-color:var(--tr-border)}
+html:is([data-palette=navy],[data-palette=forest],[data-palette=charcoal]) :is(button.primary,.primary-btn,.start,.instrument-tabs [aria-selected=true],.voice-tabs [aria-selected=true],.segmented .active){background:var(--tr-accent);color:var(--tr-base);border-color:var(--tr-accent)}
+html[data-palette] :is(button,a,input,select,summary):focus-visible{outline:3px solid var(--tr-accent,#ecc986);outline-offset:4px}
+html[data-palette] :is(button[aria-selected=true],button[aria-pressed=true]){text-decoration:underline;text-underline-offset:5px;border-width:2px}
+.style-lab{margin-top:24px}.style-lab li{margin-bottom:12px}.style-lab button{min-height:44px}.style-lab select{min-height:44px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media(forced-colors:active){button,input,select,[role=button]{border:1px solid ButtonText!important}button[aria-selected=true],button[aria-pressed=true]{outline:2px solid Highlight!important}}

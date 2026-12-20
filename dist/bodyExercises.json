@@ -1,0 +1,461 @@
+{
+  "module": "Body",
+  "safety_disclaimer": "Move slowly and never force a stretch into sharp pain, numbness, or tingling. Stop immediately if you feel joint strain.",
+  "routines": [
+    {
+      "id": "routine_guitar",
+      "name": "Guitar Hands & Strap Support (5 Mins)",
+      "exercise_ids": [
+        "body_19",
+        "body_22",
+        "body_01",
+        "body_09",
+        "body_25"
+      ]
+    },
+    {
+      "id": "routine_piano",
+      "name": "Piano Dexterity & Posture Routine (5 Mins)",
+      "exercise_ids": [
+        "body_03",
+        "body_21",
+        "body_26",
+        "body_10",
+        "body_14"
+      ]
+    },
+    {
+      "id": "routine_singing",
+      "name": "Vocalist Neck, Jaw & Core Prep (6 Mins)",
+      "exercise_ids": [
+        "body_28",
+        "body_15",
+        "body_30",
+        "body_17",
+        "body_12",
+        "body_08"
+      ]
+    },
+    {
+      "id": "routine_posture_reset",
+      "name": "Full Musician Tension Reset (5 Mins)",
+      "exercise_ids": [
+        "body_10",
+        "body_23",
+        "body_13",
+        "body_29",
+        "body_11"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "body_01",
+      "name": "Supported Wrist & Forearm Stretch",
+      "categories": [
+        "Hands & Wrists",
+        "Guitar",
+        "Piano"
+      ],
+      "type": "Stretch",
+      "duration_seconds": 30,
+      "reps": null,
+      "instructions": "Rest your forearm on a stable surface with the palm up. Let the hand extend just beyond the edge, then use your free hand to guide it slightly downward. Release at the first mild stretch and repeat on the other side."
+    },
+    {
+      "id": "body_02",
+      "name": "Reverse Wrist Extensor Stretch",
+      "categories": [
+        "Hands & Wrists",
+        "Guitar",
+        "Piano"
+      ],
+      "type": "Stretch",
+      "duration_seconds": 30,
+      "reps": null,
+      "instructions": "With the palm facing the floor, support the forearm and relax the fingers. Use light contact from your other hand to bend the wrist downward a little. Release rather than increasing pressure if the joint feels uncomfortable."
+    },
+    {
+      "id": "body_03",
+      "name": "Finger Tendon Glides",
+      "categories": [
+        "Hands & Wrists",
+        "Guitar",
+        "Piano"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "10 slow cycles",
+      "instructions": "Begin with an open, relaxed hand. Slowly explore a hooked-finger shape, a loose fist and a bent-knuckle tabletop shape, reopening between attempts. Keep every position within easy movement."
+    },
+    {
+      "id": "body_04",
+      "name": "Finger Independence Tap Drill",
+      "categories": [
+        "Hands & Wrists",
+        "Guitar",
+        "Piano"
+      ],
+      "type": "Strength",
+      "duration_seconds": null,
+      "reps": "3 sets per hand",
+      "instructions": "Set your fingertips on a table without pressing into it. Lift one finger a small amount and put it back down before trying the next. Let the wrist stay loose instead of forcing the other fingers still."
+    },
+    {
+      "id": "body_05",
+      "name": "Grip Squeeze & Wide Fan",
+      "categories": [
+        "Hands & Wrists",
+        "Guitar",
+        "Piano"
+      ],
+      "type": "Strength",
+      "duration_seconds": null,
+      "reps": "12 reps",
+      "instructions": "Hold a soft object that yields easily, such as a rolled sock. Give it a comfortable short squeeze, let go completely, then open the fingers without stretching them to their limit."
+    },
+    {
+      "id": "body_06",
+      "name": "Thumb Opposition Circles",
+      "categories": [
+        "Hands & Wrists",
+        "Guitar",
+        "Piano"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "8 touches per finger",
+      "instructions": "Bring the thumb gently to one fingertip, release, and continue across the hand. Aim for a light rounded contact rather than a pinch. Rest when the hand begins to tighten."
+    },
+    {
+      "id": "body_07",
+      "name": "Lying Alternating Arm & Leg Reach",
+      "categories": [
+        "Core & Posture",
+        "Singing",
+        "Guitar"
+      ],
+      "type": "Strength",
+      "duration_seconds": null,
+      "reps": "10 alternating reps",
+      "instructions": "Lie on a comfortable surface with bent knees and arms reaching upward. Move one arm and the opposite leg away from you only as far as your back stays easy. Bring them back and alternate while breathing normally."
+    },
+    {
+      "id": "body_08",
+      "name": "Seated Gentle Core Support",
+      "categories": [
+        "Core & Posture",
+        "Singing",
+        "Guitar"
+      ],
+      "type": "Strength",
+      "duration_seconds": 30,
+      "reps": null,
+      "instructions": "Sit with your feet supported and let the shoulders settle. Briefly add a little abdominal firmness while continuing an ordinary breath, then soften again. Include plenty of release time; do not brace continuously for the timer."
+    },
+    {
+      "id": "body_09",
+      "name": "Seated Upper-Back & Strap Support",
+      "categories": [
+        "Core & Posture",
+        "Guitar",
+        "Piano"
+      ],
+      "type": "Strength",
+      "duration_seconds": null,
+      "reps": "8 gentle repetitions",
+      "instructions": "Sit comfortably and bend your elbows beside your body. Draw the elbows slightly backward to engage the upper back, then let everything return to rest. Keep the movement small enough that your ribs and lower back do not push forward."
+    },
+    {
+      "id": "body_10",
+      "name": "Doorway Chest & Pec Opener",
+      "categories": [
+        "Core & Posture",
+        "Singing",
+        "Guitar",
+        "Piano"
+      ],
+      "type": "Stretch",
+      "duration_seconds": 30,
+      "reps": null,
+      "instructions": "Stand in an open doorway and rest your forearms lightly against its sides. Shift forward just enough to notice a gentle chest stretch, then step back to release. Lower your elbows if the shoulders feel pinched."
+    },
+    {
+      "id": "body_11",
+      "name": "Seated Shoulder-Blade Movement",
+      "categories": [
+        "Core & Posture",
+        "Singing",
+        "Piano"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "8 gentle repetitions",
+      "instructions": "With both feet resting securely, sit in a comfortable upright position. Gently move the shoulder blades toward each other and let them settle apart again. Your neck, chest and lower back should remain quiet."
+    },
+    {
+      "id": "body_12",
+      "name": "Wall Angel Alignment Drill",
+      "categories": [
+        "Core & Posture",
+        "Singing"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "10 slow reps",
+      "instructions": "Stand near a wall in a comfortable position and bend the elbows beside you. Slide the arms upward a short distance and return. Do not force contact with the wall or reach higher by arching your back."
+    },
+    {
+      "id": "body_13",
+      "name": "Sternocleidomastoid (SCM) Side Neck Stretch",
+      "categories": [
+        "Neck & Jaw",
+        "Singing",
+        "Guitar"
+      ],
+      "type": "Stretch",
+      "duration_seconds": 25,
+      "reps": null,
+      "instructions": "Keep your shoulders relaxed as you tip one ear slightly toward its shoulder. Come back to the middle before changing sides. Leave your hands off your head and stop if the movement causes dizziness or tingling."
+    },
+    {
+      "id": "body_14",
+      "name": "Suboccipital Chin Tuck",
+      "categories": [
+        "Neck & Jaw",
+        "Singing",
+        "Piano"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "10 reps",
+      "instructions": "Look forward and slide the head a small distance backward while keeping your eyes level. Ease back to your usual position. This is a gentle glide, not a chin lift or a hard press."
+    },
+    {
+      "id": "body_15",
+      "name": "Masseter Jaw Release Massage",
+      "categories": [
+        "Neck & Jaw",
+        "Singing"
+      ],
+      "type": "Mobility",
+      "duration_seconds": 45,
+      "reps": null,
+      "instructions": "Let the teeth separate and locate the soft cheek muscles near the jaw. If comfortable, make small light fingertip circles and then remove your hands. Avoid deep pressure, sore areas and contact with the throat."
+    },
+    {
+      "id": "body_16",
+      "name": "Controlled Jaw Hinge Drop",
+      "categories": [
+        "Neck & Jaw",
+        "Singing"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "8 slow reps",
+      "instructions": "Allow the lower jaw to open a little under its own weight, then close without clenching. Keep the movement straight and comfortable. Do not guide it with force or continue through catching or pain."
+    },
+    {
+      "id": "body_17",
+      "name": "Tongue Root & Floor Release",
+      "categories": [
+        "Neck & Jaw",
+        "Singing"
+      ],
+      "type": "Mobility",
+      "duration_seconds": 30,
+      "reps": null,
+      "instructions": "Keep your hands away from the throat and underside of the chin. Let the tongue rest naturally in the mouth, soften the jaw and take an ordinary breath. No pressing, swallowing manipulation or stretching is needed."
+    },
+    {
+      "id": "body_18",
+      "name": "Suprahyoid Anterior Neck Stretch",
+      "categories": [
+        "Neck & Jaw",
+        "Singing"
+      ],
+      "type": "Stretch",
+      "duration_seconds": 25,
+      "reps": null,
+      "instructions": "Sit comfortably and raise the chin only a few degrees if that feels easy. Return to level immediately if there is pressure, dizziness or discomfort. Do not pull the skin or push the head into backward extension."
+    },
+    {
+      "id": "body_19",
+      "name": "Wrist Figure-Eight Movements",
+      "categories": [
+        "Hands & Wrists",
+        "Guitar",
+        "Piano"
+      ],
+      "type": "Mobility",
+      "duration_seconds": 30,
+      "reps": null,
+      "instructions": "Join the hands loosely near your body. Move the wrists through a small figure-eight path, then try the opposite direction before resting. The fingers and elbows should not need to grip or pull."
+    },
+    {
+      "id": "body_20",
+      "name": "Forearm Pronation & Supination Rotations",
+      "categories": [
+        "Hands & Wrists",
+        "Guitar",
+        "Piano"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "12 slow rotations",
+      "instructions": "Keep your upper arms close to your sides and bend the elbows comfortably. Turn the forearms so the palms face upward, then downward, within an easy range. Let the rotation come from the forearms rather than twisting the wrists."
+    },
+    {
+      "id": "body_21",
+      "name": "Thumb-Under Piano Crossover Glide",
+      "categories": [
+        "Hands & Wrists",
+        "Piano"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "10 reps per hand",
+      "instructions": "Lay the hand loosely on a table. Slide the thumb a short distance underneath the palm and bring it back out. Use the smallest comfortable path; do not flatten or pin the wrist to gain reach."
+    },
+    {
+      "id": "body_22",
+      "name": "Fretting-Hand Spider Walk",
+      "categories": [
+        "Hands & Wrists",
+        "Guitar"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "5 cycles per hand",
+      "instructions": "Place four fingertips lightly on a table. Advance the index and ring fingers a small distance, return them, then try the middle and little fingers. Reduce the movement if the hand starts gripping or the fingers strain."
+    },
+    {
+      "id": "body_23",
+      "name": "Side-Lying Upper-Back Turn",
+      "categories": [
+        "Core & Posture",
+        "Singing",
+        "Guitar",
+        "Piano"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "6 reps per side",
+      "instructions": "Rest on your side with knees comfortably bent and arms together in front. Open the upper arm while allowing a small upper-body turn, then return. Keep the lower body supported and do not aim to reach the floor behind you."
+    },
+    {
+      "id": "body_24",
+      "name": "Seated Gentle Upper-Body Turn",
+      "categories": [
+        "Core & Posture",
+        "Singing",
+        "Guitar"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "6 reps per side",
+      "instructions": "Sit with both feet supported and hands resting. Turn the shoulders a short distance while the hips stay comfortably forward, then return to center and change sides. Avoid pulling yourself farther with your arms."
+    },
+    {
+      "id": "body_25",
+      "name": "Scapular CARs (Shoulder Blade Circles)",
+      "categories": [
+        "Core & Posture",
+        "Singing",
+        "Guitar",
+        "Piano"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "6 slow circles each way",
+      "instructions": "Let your arms hang comfortably. Move the shoulder blades through a small upward, backward, downward and forward path, then relax. Keep breathing and avoid making the neck do the work."
+    },
+    {
+      "id": "body_26",
+      "name": "Seated Pelvic Tilts (Neutral Spine Reset)",
+      "categories": [
+        "Core & Posture",
+        "Singing",
+        "Piano"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "10 slow tilts",
+      "instructions": "Sit on a stable chair and notice where your weight meets the seat. Gently rock the pelvis a little forward and backward, then settle somewhere comfortable between the two. Avoid a deep slump or exaggerated back arch."
+    },
+    {
+      "id": "body_27",
+      "name": "Lateral Rib-Cage Side Glides",
+      "categories": [
+        "Core & Posture",
+        "Singing"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "8 glides per side",
+      "instructions": "Stand comfortably with the pelvis steady. Shift the rib cage a small amount to one side and return before trying the other. Keep the shoulders approximately level rather than bending or twisting."
+    },
+    {
+      "id": "body_28",
+      "name": "Neck CARs (Controlled Articular Rotations)",
+      "categories": [
+        "Neck & Jaw",
+        "Singing",
+        "Guitar",
+        "Piano"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "4 slow circles each way",
+      "instructions": "From a relaxed forward gaze, turn the head slightly to one side and return to the middle. Repeat toward the other side only while it remains easy. Do not make full neck circles or tip the head backward."
+    },
+    {
+      "id": "body_29",
+      "name": "Lateral Jaw Glide (TMJ Mobility)",
+      "categories": [
+        "Neck & Jaw",
+        "Singing"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "6 glides per side",
+      "instructions": "Let your teeth separate slightly. Move the lower jaw a tiny distance sideways, return to center and try the other direction. Stop instead of pushing through clicking, locking or pain."
+    },
+    {
+      "id": "body_30",
+      "name": "Soft Palate Lift & Release (Silent Yawn)",
+      "categories": [
+        "Neck & Jaw",
+        "Singing"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "6 reps",
+      "instructions": "With the lips relaxed, notice the small space-making feeling of a quiet, incomplete yawn. Let it go as you breathe out normally. This is an optional internal awareness cue, not a forceful stretch or a large jaw opening."
+    },
+    {
+      "id": "body_31",
+      "name": "Tongue-to-Cheek Sweep",
+      "categories": [
+        "Neck & Jaw",
+        "Singing"
+      ],
+      "type": "Mobility",
+      "duration_seconds": null,
+      "reps": "5 circles each direction",
+      "instructions": "Keep the jaw loose while the tongue traces a gentle path along the outside of the teeth and gums. Rest, then reverse direction if comfortable. Use light contact and a small range."
+    },
+    {
+      "id": "body_32",
+      "name": "Voice-Box Hands-On Work \u00b7 Professional Reference Only",
+      "categories": [
+        "Neck & Jaw",
+        "Singing"
+      ],
+      "type": "Mobility",
+      "duration_seconds": 25,
+      "reps": null,
+      "instructions": "This entry is a professional-reference topic, not a self-guided movement. Do not grasp, move or massage the voice box using this app. Ask a qualified clinician for individual assessment if hands-on work is being considered."
+    }
+  ]
+}

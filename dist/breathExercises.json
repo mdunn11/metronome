@@ -1,0 +1,387 @@
+{
+  "module": "Breath",
+  "safety_disclaimer": "Never practice breath-hold or apnea exercises in or near water. Always keep prescribed asthma rescue medication accessible during physical or respiratory training.",
+  "exercises": [
+    {
+      "id": "breath_01",
+      "name": "Diaphragmatic (Belly) Breathing",
+      "categories": [
+        "Asthma",
+        "Singing",
+        "Running"
+      ],
+      "timing_seconds": {
+        "inhale": 4,
+        "hold_in": 0,
+        "exhale": 6,
+        "hold_out": 0
+      },
+      "instructions": "Sit in a supported position and soften the shoulders. Let a comfortable inhale gently widen the lower ribs and abdomen, then allow an easy, unforced exhale. Follow the displayed counts only if they suit your ordinary breathing.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_02",
+      "name": "Pursed-Lip Breathing",
+      "categories": [
+        "Asthma",
+        "Singing",
+        "Swimming"
+      ],
+      "timing_seconds": {
+        "inhale": 2,
+        "hold_in": 0,
+        "exhale": 5,
+        "hold_out": 0
+      },
+      "instructions": "Take a small comfortable breath through the nose. Let the air out through loosely rounded lips, without blowing hard or trying to empty the lungs. Shorten the count whenever needed.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_03",
+      "name": "360-Degree Rib Cage Expansion",
+      "categories": [
+        "Singing",
+        "Swimming",
+        "Running"
+      ],
+      "timing_seconds": {
+        "inhale": 4,
+        "hold_in": 2,
+        "exhale": 6,
+        "hold_out": 0
+      },
+      "instructions": "Rest your hands lightly around the lower ribs. Notice a little expansion at the sides as you breathe in, then release an easy breath out. A displayed pause is optional; do not lock the throat or fill to capacity.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_04",
+      "name": "Gentle Hissing Exhale",
+      "categories": [
+        "Singing",
+        "Swimming"
+      ],
+      "timing_seconds": {
+        "inhale": 4,
+        "hold_in": 4,
+        "exhale": 4,
+        "hold_out": 0
+      },
+      "instructions": "Use a comfortable inhale, an optional easy pause and a soft steady hiss on the exhale. Keep the sound quiet and stop before effort or air hunger builds. There is no need to lengthen the counts to prove stamina.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_05",
+      "name": "Nasal-Only Walking or Warmup",
+      "categories": [
+        "Asthma",
+        "Running"
+      ],
+      "timing_seconds": null,
+      "instructions": "For an easy walking warmup, try comfortable nasal breathing when it is available to you. Slow down or breathe through relaxed lips whenever you need more air. Never force nose-only breathing during discomfort or asthma symptoms.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_06",
+      "name": "Straw Resistance Breathing",
+      "categories": [
+        "Asthma",
+        "Singing"
+      ],
+      "timing_seconds": {
+        "inhale": 3,
+        "hold_in": 0,
+        "exhale": 6,
+        "hold_out": 0
+      },
+      "instructions": "Breathe in comfortably, then let a gentle exhale pass through a clean drinking straw. Keep the effort light; use ordinary breathing instead if the resistance feels difficult. This is practice coordination, not asthma treatment.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_07",
+      "name": "Box Breathing (4-4-4-4)",
+      "categories": [
+        "Singing",
+        "Running",
+        "Recovery"
+      ],
+      "timing_seconds": {
+        "inhale": 4,
+        "hold_in": 4,
+        "exhale": 4,
+        "hold_out": 4
+      },
+      "instructions": "While seated on dry land, follow the four equal phases only if they feel easy. Both pauses are optional; use the no-hold setting whenever preferred. Return to normal breathing at the first sign of air hunger or dizziness.",
+      "dryland_only": true
+    },
+    {
+      "id": "breath_08",
+      "name": "Rhythmic Cadence Breathing (3-3)",
+      "categories": [
+        "Running",
+        "Swimming"
+      ],
+      "timing_seconds": null,
+      "instructions": "During comfortable running, explore matching a few steps to each inhale and exhale without forcing a ratio. Swimming breath timing should be learned with qualified instruction; do not use screen pacing or breath holds in water.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_09",
+      "name": "Breath-Hold Walking \u00b7 Professional Reference Only",
+      "categories": [
+        "Asthma",
+        "Swimming"
+      ],
+      "timing_seconds": null,
+      "instructions": "This breath-hold walking concept is reserved for qualified individual supervision. For self-guided practice, remain seated or stationary on dry land and take comfortable ordinary breaths without a hold. Do not walk with the breath held.",
+      "dryland_only": true
+    },
+    {
+      "id": "breath_10",
+      "name": "4-7-8 Recovery Breathing",
+      "categories": [
+        "Recovery",
+        "Singing"
+      ],
+      "timing_seconds": {
+        "inhale": 4,
+        "hold_in": 7,
+        "exhale": 8,
+        "hold_out": 0
+      },
+      "instructions": "The displayed counts are an optional pacing example for seated dryland use. Keep the inhale small, skip or shorten the pause, and release an easy exhale. Choose no holds or normal breathing if any count feels demanding.",
+      "dryland_only": true
+    },
+    {
+      "id": "breath_11",
+      "name": "Quiet Supported Breathing",
+      "categories": [
+        "Asthma",
+        "Recovery"
+      ],
+      "timing_seconds": {
+        "inhale": 4,
+        "hold_in": 0,
+        "exhale": 4,
+        "hold_out": 0
+      },
+      "instructions": "Settle into a comfortable supported position. Let the breath stay quiet and gentle through the nose or relaxed lips. Allow natural movement of the ribs and abdomen; do not rigidly hold the chest still.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_12",
+      "name": "Optional Segmented Exhale",
+      "categories": [
+        "Asthma"
+      ],
+      "timing_seconds": {
+        "inhale": 4,
+        "hold_in": 0,
+        "exhale": 6,
+        "hold_out": 0
+      },
+      "instructions": "Try a comfortable inhale followed by a gentle exhale in a few small portions if that feels easy. Do not force puffs, squeeze the abdomen or try to push out trapped air. Use one smooth exhale instead whenever preferred.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_13",
+      "name": "Gentle Humming Exhale",
+      "categories": [
+        "Asthma",
+        "Singing",
+        "Recovery"
+      ],
+      "timing_seconds": {
+        "inhale": 4,
+        "hold_in": 0,
+        "exhale": 6,
+        "hold_out": 0
+      },
+      "instructions": "After an easy inhale, add a light comfortable hum to the exhale. Keep the pitch near your speaking range and the volume quiet. Stop if the nose, throat or breath feels strained; no medical benefit is promised.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_14",
+      "name": "Side-Lying Rib Release",
+      "categories": [
+        "Asthma",
+        "Singing",
+        "Recovery"
+      ],
+      "timing_seconds": {
+        "inhale": 4,
+        "hold_in": 0,
+        "exhale": 6,
+        "hold_out": 0
+      },
+      "instructions": "Lie on your side with enough support to stay comfortable. Rest a hand on the upper-side ribs and notice their small movement during an ordinary breath. Change position if there is pressure or discomfort.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_15",
+      "name": "Appoggio Rib Suspension",
+      "categories": [
+        "Singing"
+      ],
+      "timing_seconds": {
+        "inhale": 4,
+        "hold_in": 0,
+        "exhale": 10,
+        "hold_out": 0
+      },
+      "instructions": "Let a comfortable inhale create a little lower-rib space. During the easy exhale, avoid collapsing abruptly while also avoiding a rigid rib hold. Shorten the exhale well before you need to push or squeeze.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_16",
+      "name": "Pulsed 'S-T-K' Diaphragm Engagement",
+      "categories": [
+        "Singing"
+      ],
+      "timing_seconds": null,
+      "instructions": "After a small easy breath, make a few quiet s, t and k sounds with brief rests. Let articulation stay crisp without bracing hard or tightening the throat. Reset with ordinary breathing between short attempts.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_17",
+      "name": "Silent Catch-Breath Drill",
+      "categories": [
+        "Singing",
+        "Swimming"
+      ],
+      "timing_seconds": {
+        "inhale": 1,
+        "hold_in": 0,
+        "exhale": 8,
+        "hold_out": 0
+      },
+      "instructions": "Take a quick but comfortable breath without gasping, then let the air out gently. The short inhale and longer exhale are suggestions, not demands. Use a slower inhale if a quick one creates noise, tension or breathlessness.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_18",
+      "name": "Candle-Flame Exhale",
+      "categories": [
+        "Singing"
+      ],
+      "timing_seconds": {
+        "inhale": 4,
+        "hold_in": 0,
+        "exhale": 8,
+        "hold_out": 0
+      },
+      "instructions": "Breathe in comfortably and imagine sending out a thin, even stream of air. Use the image of gently moving an imaginary flame; no actual flame is needed. Stop the exhale before it becomes effortful.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_19",
+      "name": "Trickle-Exhale Simulation",
+      "categories": [
+        "Swimming"
+      ],
+      "timing_seconds": {
+        "inhale": 2,
+        "hold_in": 0,
+        "exhale": 7,
+        "hold_out": 0
+      },
+      "instructions": "For a stationary dryland exercise, take a comfortable mouth inhale and release air gently through the nose or relaxed lips. The rhythm only illustrates a swimming-related breath pattern. Do not perform timed holds or use a screen pacer in water.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_20",
+      "name": "Apnea Walking \u00b7 Professional Reference Only",
+      "categories": [
+        "Swimming",
+        "Running"
+      ],
+      "timing_seconds": null,
+      "instructions": "This apnea-walking concept is not a self-guided drill. Stay stationary on dry land and choose easy breathing without holds unless a qualified professional has provided individual supervision. Do not use breath holds while walking or running.",
+      "dryland_only": true
+    },
+    {
+      "id": "breath_21",
+      "name": "Snorkel-Style Mouth Inhale / Nose Exhale",
+      "categories": [
+        "Swimming"
+      ],
+      "timing_seconds": {
+        "inhale": 2,
+        "hold_in": 0,
+        "exhale": 5,
+        "hold_out": 0
+      },
+      "instructions": "Practice a relaxed mouth inhale followed by an easy nasal exhale while stationary on dry land. Avoid swallowing air or blowing hard. This is a coordination example, not instruction to hold the breath underwater.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_22",
+      "name": "Supine Thoracic Extension Breathing",
+      "categories": [
+        "Swimming",
+        "Recovery"
+      ],
+      "timing_seconds": {
+        "inhale": 4,
+        "hold_in": 2,
+        "exhale": 6,
+        "hold_out": 0
+      },
+      "instructions": "Lie supported on your back and place the arms only where the shoulders are comfortable. Notice gentle rib movement as you breathe normally. Skip any pause and lower the arms if the position feels tight.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_23",
+      "name": "2-1-2 Power Cadence",
+      "categories": [
+        "Running"
+      ],
+      "timing_seconds": null,
+      "instructions": "While running at a manageable effort, explore a breathing rhythm that fits your steps. Do not force sharp sniffs or forceful exhales to match a number. Slow down and use ordinary breathing if the pattern feels uncomfortable.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_24",
+      "name": "Odd-Numbered Footstrike Pattern (3-2 Rhythm)",
+      "categories": [
+        "Running"
+      ],
+      "timing_seconds": null,
+      "instructions": "If comfortable during an easy run, try one inhale across three steps and one exhale across two. Adjust or abandon the ratio as your breathing needs change. This is a rhythm experiment, not a guarantee against side stitches.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_25",
+      "name": "Physiological Sigh (Double Inhale)",
+      "categories": [
+        "Asthma",
+        "Running",
+        "Recovery"
+      ],
+      "timing_seconds": {
+        "inhale": 3,
+        "hold_in": 0,
+        "exhale": 6,
+        "hold_out": 0
+      },
+      "instructions": "If it feels easy, take a comfortable inhale with a small extra sip, then release one relaxed sigh. Return to ordinary breathing before another attempt. Avoid repeated deep or sharp inhalations and stop for dizziness or air hunger.",
+      "dryland_only": false
+    },
+    {
+      "id": "breath_26",
+      "name": "Easy Quiet Breathing",
+      "categories": [
+        "Asthma",
+        "Recovery",
+        "Singing"
+      ],
+      "timing_seconds": {
+        "inhale": 4,
+        "hold_in": 0,
+        "exhale": 6,
+        "hold_out": 0
+      },
+      "instructions": "Sit comfortably and allow an easy breath in and out through the nose or relaxed lips. Keep both hands resting and leave the nostrils unobstructed. There are no holds or special hand positions; ordinary breathing is always an option.",
+      "dryland_only": false
+    }
+  ]
+}

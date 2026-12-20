@@ -1,0 +1,13 @@
+const Drums=(()=>{let noise;function hits(groove,pulse,beats,denominator=4){if(groove==='off')return [];const index=pulse%beats,compound=Number(denominator)===8&&beats%3===0&&beats>=6;const hits=[];const hat=(at,velocity)=>hits.push({sound:'hat',at,velocity});hat(0,index===0?.55:.38);if(!compound)hat(groove==='shuffle'?2/3:.5,.26);
+if(groove==='half'){if(index===0)hits.push({sound:'kick',at:0,velocity:.85});if(index===Math.floor(beats/2))hits.push({sound:'snare',at:0,velocity:.65});}
+else if(compound){if(index%6===0)hits.push({sound:'kick',at:0,velocity:.8});if(index%6===3)hits.push({sound:'snare',at:0,velocity:.65});}
+else{if(index===0||(beats>=4&&index===Math.floor(beats/2)))hits.push({sound:'kick',at:0,velocity:.85});if((beats>=4&&index===1)||index===beats-1)hits.push({sound:'snare',at:0,velocity:.65});}
+return hits;}
+function noiseBuffer(audio){if(!noise||noise.sampleRate!==audio.sampleRate){noise=audio.createBuffer(1,Math.ceil(audio.sampleRate*.25),audio.sampleRate);const data=noise.getChannelData(0);for(let i=0;i<data.length;i++)data[i]=Math.random()*2-1;}return noise;}
+function play(audio,destination,time,hit,track,level){const gain=audio.createGain();gain.gain.setValueAtTime(Math.max(.0001,hit.velocity*level),time);let source;
+if(hit.sound==='kick'){source=audio.createOscillator();source.frequency.setValueAtTime(140,time);source.frequency.exponentialRampToValueAtTime(45,time+.13);gain.gain.exponentialRampToValueAtTime(.0001,time+.19);source.connect(gain);track(source);source.start(time);source.stop(time+.2);}
+else{source=audio.createBufferSource();source.buffer=noiseBuffer(audio);const filter=audio.createBiquadFilter();filter.type='highpass';filter.frequency.value=hit.sound==='hat'?7000:1300;source.connect(filter);filter.connect(gain);const length=hit.sound==='hat'?.045:.13;gain.gain.exponentialRampToValueAtTime(.0001,time+length);track(source);source.start(time);source.stop(time+length+.01);
+if(hit.sound==='snare'){const body=audio.createOscillator(),bodyGain=audio.createGain();body.frequency.setValueAtTime(180,time);bodyGain.gain.setValueAtTime(hit.velocity*level*.3,time);bodyGain.gain.exponentialRampToValueAtTime(.0001,time+.09);body.connect(bodyGain);bodyGain.connect(destination);track(body);body.start(time);body.stop(time+.1);}}
+gain.connect(destination);}
+function schedule(audio,destination,time,pulse,seconds,beats,denominator,end,track){const groove=document.getElementById('drumGroove').value,level=Number(document.getElementById('drumLevel').value)/100;for(const hit of hits(groove,pulse,beats,denominator)){const at=time+hit.at*seconds;if(at<end)play(audio,destination,at,hit,track,level);}}
+return {hits,schedule};})();

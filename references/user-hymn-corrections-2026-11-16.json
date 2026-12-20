@@ -1,0 +1,9 @@
+{
+  "source": "Numbers supplied by the user in this conversation",
+  "providedOn": "2026-11-16",
+  "references": [
+    {"title":"My Soul Loves Jesus","number":82,"status":"Confirms existing Hymnary-index reference"},
+    {"title":"Yes, Lord","number":667,"status":"User supplied; edition not matched to YL1982, whose index ends at 525"},
+    {"title":"At the Cross / Alas! and Did My Savior Bleed","number":104,"status":"User supplied shared entry; printed score not independently checked"}
+  ]
+}

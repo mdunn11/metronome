@@ -1,0 +1,76 @@
+{
+  "source": "https://hymnary.org/hymnal/YL1982",
+  "checked": "2026-11-08",
+  "scope": "Metadata read from the accessible hymnal index. Individual entry pages and some later index pages returned HTTP 403. Harmony, time signatures and printed score arrangements were not verified.",
+  "publisher": "Church of God in Christ Publishing House, Memphis, 1982",
+  "matches": [
+    {
+      "number": "11",
+      "title": "Holy, holy, holy! Lord God Almighty!",
+      "tune": "[Holy, holy, holy! Lord God Almighty!]",
+      "href": "/hymn/YL1982/11",
+      "tuneHref": "/tune/nicaea_dykes"
+    },
+    {
+      "number": "30",
+      "title": "Let us break bread together on our knees",
+      "tune": "[Let us break bread together on our knees]",
+      "href": "/hymn/YL1982/30",
+      "tuneHref": "/tune/let_us_break_bread_spiritual"
+    },
+    {
+      "number": "31",
+      "title": "Guide me, O Thou great Jehovah",
+      "tune": "[Guide me, O Thou great Jehovah]",
+      "href": "/hymn/YL1982/31",
+      "tuneHref": "/tune/zion_hastings"
+    },
+    {
+      "number": "44",
+      "title": "Bless that wonderful Name of Jesus",
+      "tune": "[Bless that wonderful Name of Jesus]",
+      "href": "/hymn/YL1982/44",
+      "tuneHref": "/tune/bless_that_wonderful_name_of_jesus_trad"
+    },
+    {
+      "number": "52",
+      "title": "Praise God from whom all blessings flow",
+      "tune": "[Praise God from whom all blessings flow]",
+      "href": "/hymn/YL1982/52",
+      "tuneHref": "/tune/praise_god_from_whom_all_blessing_martin"
+    },
+    {
+      "number": "58",
+      "title": "Praise God, from whom all blessings flow",
+      "tune": "[Praise God, from whom all blessings flow]",
+      "href": "/hymn/YL1982/58",
+      "tuneHref": "/tune/old_hundredth_bourgeois"
+    },
+    {
+      "number": "76",
+      "title": "Be not dismayed whate'er betide",
+      "tune": "[Be not dismayed whate'er betide]",
+      "href": "/hymn/YL1982/76",
+      "tuneHref": "/tune/god_cares_martin"
+    },
+    {
+      "number": "82",
+      "title": "My soul loves Jesus",
+      "tune": "[My soul loves Jesus]",
+      "href": "/hymn/YL1982/82",
+      "tuneHref": "/tune/my_soul_loves_jesus_mason"
+    },
+    {
+      "number": "93",
+      "title": "Blessed assurance, Jesus is mine!",
+      "tune": "[Blessed assurance, Jesus is mine]",
+      "href": "/hymn/YL1982/93",
+      "tuneHref": "/tune/blessed_assurance_jesus_is_mine_knapp"
+    }
+  ],
+  "pendingReferences": [
+    "Yes, Lord",
+    "Alas! and Did My Savior Bleed",
+    "At the Cross"
+  ]
+}
