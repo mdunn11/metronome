@@ -27,7 +27,7 @@ Do not double-click index.html: JSON fetching needs a web origin. Microphones re
 
 ## GitHub upload
 
-1. Create a repository. Keep it **private** until you choose a license and review content rights.
+1. This project is available for early user testing. No open-source license has been assigned. Accounts, cloud sync, and subscriptions are not yet implemented.
 2. Extract the GitHub ZIP and upload the contents of its `tempo-rise/` folder, preserving folders.
 3. The browser uploader may require batches: upload `dist/`, then `tests/`, then the remaining files and folders. Do not upload the ZIP itself as the source.
 4. Alternatively, use Git:
